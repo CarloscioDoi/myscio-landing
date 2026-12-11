@@ -296,3 +296,13 @@ section[id] .stato:first-child{margin-top:0}
   .telefoni{gap:10px}.telefoni img{border-radius:12px}.telefoni figcaption{font-size:12px}
   .sfoglia{flex-direction:column}
 }
+
+/* ── note legali ── */
+.legale{max-width:1400px;margin:0 auto;padding:30px var(--pad) 70px}
+.legale section{max-width:760px;margin:0;padding:0 0 30px}
+.legale h2{font-size:27px;margin:14px 0 12px}
+.legale h3{font-size:20px;margin:20px 0 8px;color:var(--gold)}
+.legale p,.legale li{color:var(--soft);margin-bottom:10px}
+.legale ul{padding-left:20px}
+.legale b{font-weight:600;color:var(--ink)}
+.modulo .azioni{margin-top:0}

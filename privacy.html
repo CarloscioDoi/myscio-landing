@@ -1,347 +1,168 @@
 <!doctype html>
 <html lang="it">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Informativa sulla privacy — MySciò</title>
-<meta name="description" content="Informativa sulla privacy di MySciò e dei suoi prodotti: EasyWait, MySciòApp, HACCPPLAY, MyMood, Globish Essenziale." />
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✨</text></svg>" />
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<meta name="description" content="Informativa sulla privacy di MySciò.">
+<meta property="og:title" content="Informativa sulla privacy — MySciò">
+<meta property="og:description" content="Informativa sulla privacy di MySciò.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://myscio.it/privacy">
+<meta property="og:image" content="https://myscio.it/assets/img/condividi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://myscio.it/privacy">
+<meta name="theme-color" content="#0e1013">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%230e1013'/><circle cx='50' cy='50' r='18' fill='%23c9a463'/></svg>">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --bg-0:#0a0e1a;
-    --bg-1:#0f1526;
-    --bg-2:#141b32;
-    --ink-0:#f5f3ee;
-    --ink-1:#c7cbdb;
-    --ink-2:#8890a8;
-    --gold:#e8b84b;
-    --gold-soft:#f3d78a;
-    --line:rgba(232,184,75,0.16);
-  }
-
-  *{box-sizing:border-box;}
-  body{
-    margin:0;
-    background:
-      radial-gradient(1100px 600px at 15% -10%, rgba(232,184,75,0.10), transparent 60%),
-      radial-gradient(900px 500px at 90% 0%, rgba(61,139,216,0.08), transparent 55%),
-      linear-gradient(180deg, var(--bg-0), var(--bg-1) 40%, var(--bg-0));
-    color:var(--ink-0);
-    font-family:'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-    -webkit-font-smoothing:antialiased;
-    min-height:100vh;
-  }
-  h1,h2,h3{
-    font-family:'Poppins', 'Inter', sans-serif;
-    margin:0;
-  }
-  a{color:var(--gold-soft); text-decoration:none;}
-  a:hover{ text-decoration:underline; }
-
-  .wrap{
-    max-width:1120px;
-    margin:0 auto;
-    padding:0 24px;
-  }
-
-  header{ padding:28px 0; }
-  header .wrap{
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-  }
-  .brand{
-    display:flex;
-    align-items:center;
-    gap:10px;
-    font-family:'Poppins', sans-serif;
-    font-weight:700;
-    font-size:1.15rem;
-    letter-spacing:0.02em;
-  }
-  .brand .dot{
-    width:9px; height:9px; border-radius:50%;
-    background:var(--gold);
-    box-shadow:0 0 14px 2px rgba(232,184,75,0.55);
-  }
-  header nav a{
-    color:var(--ink-2);
-    font-size:0.92rem;
-    font-weight:500;
-    margin-left:28px;
-    transition:color .2s ease;
-  }
-  header nav a:hover{ color:var(--gold-soft); text-decoration:none; }
-
-  main{ padding:36px 0 90px; }
-  .legal{
-    max-width:760px;
-    margin:0 auto;
-  }
-  .legal .eyebrow{
-    display:inline-flex;
-    align-items:center;
-    gap:8px;
-    padding:7px 16px;
-    border-radius:999px;
-    border:1px solid var(--line);
-    background:rgba(232,184,75,0.05);
-    color:var(--gold-soft);
-    font-size:0.8rem;
-    font-weight:500;
-    letter-spacing:0.03em;
-    margin-bottom:20px;
-  }
-  .legal h1{
-    font-size:clamp(2rem, 4.4vw, 2.8rem);
-    font-weight:800;
-    line-height:1.1;
-    letter-spacing:-0.01em;
-  }
-  .legal .updated{
-    margin-top:14px;
-    color:var(--ink-2);
-    font-size:0.88rem;
-  }
-  .legal section{
-    margin-top:44px;
-    padding-top:36px;
-    border-top:1px solid rgba(255,255,255,0.07);
-  }
-  .legal section:first-of-type{
-    border-top:none;
-    margin-top:40px;
-    padding-top:0;
-  }
-  .legal h2{
-    font-size:1.3rem;
-    font-weight:700;
-    color:var(--ink-0);
-  }
-  .legal h3{
-    margin-top:22px;
-    font-size:1.02rem;
-    font-weight:600;
-    color:var(--ink-0);
-  }
-  .legal p{
-    margin-top:14px;
-    color:var(--ink-1);
-    font-size:0.98rem;
-    line-height:1.7;
-  }
-  .legal ul{
-    margin:14px 0 0;
-    padding-left:20px;
-    color:var(--ink-1);
-    font-size:0.98rem;
-    line-height:1.7;
-  }
-  .legal li{ margin-top:8px; }
-  .legal li b, .legal p b{ color:var(--ink-0); font-weight:600; }
-  .legal .box{
-    margin-top:16px;
-    padding:18px 20px;
-    border-radius:14px;
-    background:rgba(255,255,255,0.03);
-    border:1px solid rgba(255,255,255,0.08);
-  }
-  .legal .box p{ margin-top:0; }
-  .legal .box p + p{ margin-top:8px; }
-
-  .back{
-    display:inline-flex;
-    align-items:center;
-    gap:8px;
-    margin-bottom:8px;
-    color:var(--ink-2);
-    font-size:0.9rem;
-    font-weight:500;
-  }
-  .back:hover{ color:var(--gold-soft); }
-
-  footer{ padding:60px 0 40px; border-top:1px solid rgba(255,255,255,0.06); }
-  .foot-bottom{
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    flex-wrap:wrap;
-    gap:16px;
-    color:var(--ink-2);
-    font-size:0.85rem;
-  }
-  .foot-links{ display:flex; gap:22px; flex-wrap:wrap; }
-  .foot-links a{ color:var(--ink-2); transition:color .2s ease; }
-  .foot-links a:hover{ color:var(--gold-soft); text-decoration:none; }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
-
-  <header>
-    <div class="wrap">
-      <a class="brand" href="/"><span class="dot"></span> MySciò</a>
-      <nav>
-        <a href="/termini.html">Termini di servizio</a>
-        <a href="mailto:info@myscio.it">Contatti</a>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-    <div class="wrap">
-      <div class="legal">
-        <a class="back" href="/">← Torna alla home</a>
-        <div class="eyebrow">🔒 Privacy</div>
-        <h1>Informativa sulla privacy</h1>
-        <p class="updated">Ultimo aggiornamento: 30 settembre 2026</p>
-
-        <section>
-          <h2>1. Titolare del trattamento</h2>
-          <p>Il titolare del trattamento dei dati opera sotto il marchio <b>MySciò</b>, con sede in Italia. Per qualsiasi richiesta relativa al trattamento dei tuoi dati personali puoi scrivere a <a href="mailto:info@myscio.it">info@myscio.it</a>.</p>
-          <p>Questa informativa si applica al sito myscio.it e a tutti i prodotti della famiglia MySciò — <b>EasyWait</b>, <b>MySciòApp</b>, <b>HACCPPLAY</b>, <b>MyMood</b> e <b>Globish Essenziale</b>. Ciascun prodotto è raggiungibile tramite il proprio sottodominio (es. easywait.myscio.it).</p>
-        </section>
-
-        <section>
-          <h2>2. Che dati raccogliamo</h2>
-          <p>I dati raccolti dipendono da quale prodotto usi:</p>
-
-          <h3>EasyWait</h3>
-          <ul>
-            <li><b>Cliente in lista d'attesa</b>: nome, numero di telefono, numero di persone del gruppo, eventuali note lasciate al momento dell'iscrizione.</li>
-            <li><b>Titolare/staff del locale</b>: nome, email, password (cifrata), ruolo.</li>
-          </ul>
-
-          <h3>MySciòApp</h3>
-          <ul>
-            <li><b>Titolare/staff del locale</b>: nome, email, password (cifrata), ruolo.</li>
-            <li><b>Dati operativi del locale</b>: menu, comande e ordini registrati durante il servizio. Non è richiesto alcun dato personale del cliente finale per usare il menu digitale, salvo che il locale scelga di raccoglierlo autonomamente.</li>
-          </ul>
-
-          <h3>HACCPPLAY</h3>
-          <ul>
-            <li><b>Titolare dell'account</b>: nome, email, password (cifrata), dati di fatturazione gestiti tramite Stripe (vedi punto 5).</li>
-            <li><b>Registri di autocontrollo alimentare</b>: temperature, checklist, ricevimento merci, etichette e non conformità inseriti dal titolare stesso. Sono dati che riguardano l'attività del locale, non categorie particolari di dati personali di terzi.</li>
-          </ul>
-
-          <h3>MyMood</h3>
-          <ul>
-            <li><b>Profilo dell'artista/locale</b>: nome d'arte o ragione sociale, biografia, generi musicali, contatti, date ed eventi pubblicati, immagini caricate.</li>
-            <li><b>Fan che lasciano un contatto</b> tramite il modulo "Lascia il tuo contatto" presente sul profilo: nome, email (opzionale), profilo Instagram (opzionale), numero WhatsApp (opzionale). Questo dato viene raccolto solo con consenso esplicito, spuntato dall'utente al momento dell'invio del modulo, per essere ricontattato riguardo alle prossime serate.</li>
-          </ul>
-
-          <h3>Globish Essenziale</h3>
-          <ul>
-            <li><b>Titolare dell'account</b>: email, password (cifrata), dati di fatturazione dell'abbonamento gestiti tramite Stripe (vedi punto 5).</li>
-            <li><b>Dati di studio</b>: parole imparate, situazioni completate, statistiche di ripasso e streak giornaliero, salvati per farti ritrovare i progressi ad ogni accesso.</li>
-            <li><b>Compagno di conversazione AI</b>: se lo usi, il testo che scrivi o dici in chat viene inviato ad <b>Anthropic</b>, il fornitore del modello linguistico che genera le risposte (vedi punto 5).</li>
-            <li><b>Controllo della pronuncia</b>: il riconoscimento vocale è gestito direttamente dal tuo browser (es. dai servizi di Google su Chrome); l'audio non passa mai dai nostri server.</li>
-            <li><b>Ascolto della pronuncia (sintesi vocale)</b>: il testo delle parole/frasi dell'app (non un tuo dato personale) viene inviato a <b>Microsoft</b> per generare l'audio.</li>
-          </ul>
-
-          <h3>Su tutti i prodotti</h3>
-          <ul>
-            <li><b>Dati tecnici di utilizzo</b>: indirizzo IP, tipo di dispositivo e browser, pagine visitate — raccolti automaticamente dai nostri server per motivi di sicurezza e per il corretto funzionamento del servizio.</li>
-          </ul>
-          <p>Non raccogliamo dati di pagamento direttamente: le transazioni di HACCPPLAY e di Globish Essenziale sono gestite da <b>Stripe</b>, che tratta quei dati secondo la propria informativa.</p>
-        </section>
-
-        <section>
-          <h2>3. Come e perché usiamo i tuoi dati</h2>
-          <p>Trattiamo i tuoi dati per le seguenti finalità:</p>
-          <ul>
-            <li><b>Erogare il servizio richiesto</b>: es. gestire la tua posizione in lista d'attesa e avvisarti quando un tavolo è pronto (base giuridica: esecuzione di un contratto/servizio richiesto dall'interessato).</li>
-            <li><b>Inviare comunicazioni di servizio via WhatsApp</b>: aggiornamenti sullo stato della tua prenotazione, con il tuo consenso esplicito raccolto al momento dell'iscrizione alla lista (base giuridica: consenso).</li>
-            <li><b>Avvisarti di nuove date/eventi su MyMood</b>, se hai lasciato un contatto tramite l'apposito modulo e hai spuntato la casella di consenso (base giuridica: consenso).</li>
-            <li><b>Mandarti il codice di prova gratuita e i promemoria di scadenza/rinnovo dell'abbonamento su Globish Essenziale</b>, via email (base giuridica: esecuzione di un contratto/servizio richiesto dall'interessato).</li>
-            <li><b>Sicurezza e prevenzione abusi</b>: es. limitare richieste eccessive da uno stesso indirizzo IP (base giuridica: legittimo interesse).</li>
-            <li><b>Adempimenti di legge</b>, quando applicabile.</li>
-          </ul>
-          <p>Non utilizziamo i tuoi dati per finalità di marketing senza un consenso separato e specifico.</p>
-        </section>
-
-        <section>
-          <h2>4. Messaggi WhatsApp</h2>
-          <p><b>EasyWait</b> usa la <b>WhatsApp Business Platform di Meta</b> per inviare messaggi di servizio (non promozionali): aggiornamenti sulla posizione in lista d'attesa (conferma dell'iscrizione, avviso di tavolo disponibile, conferma o scadenza della proposta). Per farlo, il tuo numero di telefono e il contenuto di questi messaggi vengono condivisi con Meta Platforms Inc., che li tratta come fornitore di servizi di messaggistica secondo la <a href="https://www.whatsapp.com/legal/business-data-transfer-policy" target="_blank" rel="noopener">Business Data Transfer Policy di WhatsApp</a>.</p>
-          <p>Puoi in qualsiasi momento richiedere allo staff del locale di essere rimosso dalla lista; questo interrompe l'invio di ulteriori messaggi relativi a quella richiesta.</p>
-        </section>
-
-        <section>
-          <h2>5. Con chi condividiamo i dati</h2>
-          <p>Oltre a Meta (per l'invio dei messaggi WhatsApp, vedi punto 4), i tuoi dati possono essere trattati dai fornitori tecnologici che ci permettono di erogare il servizio, tutti vincolati da accordi di trattamento dati conformi al GDPR:</p>
-          <ul>
-            <li><b>Render.com</b> e <b>Vercel Inc.</b> — hosting delle applicazioni e dei database.</li>
-            <li><b>Stripe, Inc.</b> — gestione dei pagamenti per l'abbonamento a HACCPPLAY e a Globish Essenziale. Stripe riceve direttamente i dati della carta/metodo di pagamento; noi non li vediamo né li conserviamo.</li>
-            <li><b>Anthropic PBC</b> — genera le risposte del Compagno di conversazione AI di Globish Essenziale a partire dai messaggi che gli scrivi.</li>
-            <li><b>Microsoft Corporation</b> — sintesi vocale (ascolto della pronuncia) su Globish Essenziale.</li>
-            <li><b>Resend</b> — invio delle email transazionali di Globish Essenziale (codice di prova, promemoria di scadenza/rinnovo).</li>
-            <li><b>Sentry (Functional Software, Inc.)</b> — monitoraggio tecnico degli errori su Globish Essenziale, per individuare e correggere malfunzionamenti.</li>
-            <li>Fornitori di infrastruttura database (PostgreSQL / MongoDB gestiti) usati per conservare i dati in modo sicuro.</li>
-          </ul>
-          <p><b>Trasferimento dati fuori dall'UE.</b> Il servizio EasyWait è ospitato su server situati negli Stati Uniti (Oregon). Questo comporta un trasferimento dei dati fuori dallo Spazio Economico Europeo, effettuato sulla base delle clausole contrattuali standard adottate dalla Commissione Europea e delle garanzie offerte dal fornitore di hosting. MySciòApp e HACCPPLAY sono invece ospitati su server situati nell'Unione Europea (Francoforte).</p>
-          <p>Non vendiamo né cediamo i tuoi dati a terzi per finalità pubblicitarie.</p>
-        </section>
-
-        <section>
-          <h2>6. Per quanto tempo conserviamo i dati</h2>
-          <p>I dati relativi a una singola prenotazione/lista d'attesa vengono conservati per il tempo necessario a gestire la serata e, successivamente, per un periodo ragionevole a fini di cronologia e assistenza, salvo cancellazione anticipata da parte del titolare del locale o su tua richiesta. I dati degli account staff/titolari vengono conservati finché l'account resta attivo.</p>
-        </section>
-
-        <section>
-          <h2>7. I tuoi diritti</h2>
-          <p>In base al GDPR, hai il diritto di richiedere in qualsiasi momento:</p>
-          <ul>
-            <li>l'<b>accesso</b> ai tuoi dati personali;</li>
-            <li>la <b>rettifica</b> di dati inesatti o incompleti;</li>
-            <li>la <b>cancellazione</b> dei tuoi dati ("diritto all'oblio");</li>
-            <li>la <b>limitazione</b> del trattamento;</li>
-            <li>la <b>portabilità</b> dei dati;</li>
-            <li>l'<b>opposizione</b> al trattamento basato su legittimo interesse.</li>
-          </ul>
-          <p>Per esercitare questi diritti scrivi a <a href="mailto:info@myscio.it">info@myscio.it</a>. Hai inoltre sempre il diritto di proporre reclamo al Garante per la protezione dei dati personali.</p>
-        </section>
-
-        <section>
-          <h2>8. Cookie</h2>
-          <p>Il sito myscio.it non utilizza cookie di profilazione o di terze parti a fini pubblicitari. Alcuni dei nostri prodotti (es. EasyWait) usano un cookie tecnico per ricordare la lingua selezionata, strettamente necessario al funzionamento del servizio e non soggetto a consenso preventivo.</p>
-          <p>Per la grafica del sito carichiamo i caratteri tipografici da Google Fonts: il tuo browser effettua quindi una richiesta ai server di Google, che riceve il tuo indirizzo IP secondo la propria informativa privacy. Non viene impostato alcun cookie di tracciamento da questo servizio.</p>
-        </section>
-
-        <section>
-          <h2>9. Modifiche a questa informativa</h2>
-          <p>Potremmo aggiornare periodicamente questa informativa per riflettere cambiamenti nei nostri servizi o negli obblighi di legge. La data di ultimo aggiornamento è indicata in cima alla pagina.</p>
-        </section>
-
-        <section>
-          <h2>10. Contatti</h2>
-          <div class="box">
-            <p>Per qualsiasi domanda su questa informativa o sul trattamento dei tuoi dati:</p>
-            <p><a href="mailto:info@myscio.it">info@myscio.it</a></p>
-          </div>
-        </section>
-      </div>
-    </div>
-  </main>
-
-  <footer>
-    <div class="wrap">
-      <div class="foot-bottom">
-        <div>© <span id="year"></span> MySciò — Tutti i diritti riservati</div>
-        <div class="foot-links">
-          <a href="/">Home</a>
-          <a href="/termini.html">Termini di servizio</a>
-          <span>EasyWait <small>(in arrivo)</small></span>
-          <a href="https://myapp.myscio.it" target="_blank" rel="noopener">MySciòApp</a>
-          <a href="https://haccpplay.myscio.it" target="_blank" rel="noopener">HACCPPLAY</a>
-          <a href="https://mymood.myscio.it" target="_blank" rel="noopener">MyMood</a>
-          <a href="https://globishessenziale.myscio.it" target="_blank" rel="noopener">Globish Essenziale</a>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<a class="salta" href="#contenuto">Vai al contenuto</a>
+<header class="testa">
+  <a class="logo" href="/">MySci<b>ò</b></a>
+  <button class="apri-menu" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Principale"><a href="/system-thinking">System Thinking</a><a href="/visual-ai">Visual AI</a><a href="/sound-lab">Sound Lab</a><a href="/digital-lab">Digital Lab</a><a href="/about">About</a><a class="contatti" href="/contatti">Contatti</a></nav>
+</header>
+<main id="contenuto">
+<section class="apertura">
+  <p class="eye">Privacy</p><h1>Informativa sulla privacy</h1><p class="guida">Ultimo aggiornamento: 11 dicembre 2026</p>
+</section><div class="legale"><section>
+<h2>1. Titolare del trattamento</h2>
+<p>Il titolare del trattamento dei dati opera sotto il marchio <b>MySciò</b>, con sede in Italia. Per qualsiasi richiesta relativa al trattamento dei tuoi dati personali puoi scrivere a <a href="mailto:info@myscio.it">info@myscio.it</a>.</p>
+<p>Questa informativa si applica al sito myscio.it e a tutti i prodotti della famiglia MySciò — <b>EasyWait</b>, <b>MySciòApp</b>, <b>HACCPPLAY</b>, <b>MyMood</b>, <b>Globish Essenziale</b>, <b>MyShift</b> e <b>Rent&amp;Book</b>.</p>
+</section>
+<section>
+<h2>2. Che dati raccogliamo</h2>
+<p>I dati raccolti dipendono da cosa usi:</p>
+<h3>Sito myscio.it</h3>
+<ul>
+<li><b>Se ci scrivi</b>: nome, indirizzo email e quello che scrivi nel messaggio. Il modulo contatti non salva nulla sul sito: prepara l'email nel tuo programma di posta.</li>
+</ul>
+<h3>EasyWait</h3>
+<ul>
+<li><b>Cliente in lista d'attesa</b>: nome, numero di telefono, numero di persone del gruppo, eventuali note lasciate al momento dell'iscrizione.</li>
+<li><b>Titolare/staff del locale</b>: nome, email, password (cifrata), ruolo.</li>
+</ul>
+<h3>MySciòApp</h3>
+<ul>
+<li><b>Titolare/staff del locale</b>: nome, email, password (cifrata), ruolo.</li>
+<li><b>Dati operativi del locale</b>: menu, comande e ordini registrati durante il servizio. Non è richiesto alcun dato personale del cliente finale per usare il menu digitale, salvo che il locale scelga di raccoglierlo autonomamente.</li>
+</ul>
+<h3>HACCPPLAY</h3>
+<ul>
+<li><b>Titolare dell'account</b>: nome, email, password (cifrata), dati di fatturazione dell'abbonamento gestiti tramite Stripe (vedi punto 5).</li>
+<li><b>Registri di autocontrollo alimentare</b>: temperature, checklist, ricevimento merci, etichette e non conformità inseriti dal titolare stesso. Sono dati che riguardano l'attività del locale, non categorie particolari di dati personali di terzi.</li>
+</ul>
+<h3>MyMood</h3>
+<ul>
+<li><b>Profilo dell'artista/locale</b>: nome d'arte o ragione sociale, biografia, generi musicali, contatti, date ed eventi pubblicati, immagini caricate.</li>
+<li><b>Fan che lasciano un contatto</b> tramite il modulo "Lascia il tuo contatto" presente sul profilo: nome, email (opzionale), profilo Instagram (opzionale), numero WhatsApp (opzionale). Questo dato viene raccolto solo con consenso esplicito, spuntato dall'utente al momento dell'invio del modulo, per essere ricontattato riguardo alle prossime serate.</li>
+</ul>
+<h3>Globish Essenziale</h3>
+<ul>
+<li><b>Titolare dell'account</b>: email, password (cifrata). Per gli abbonamenti attivati in passato, dati di fatturazione gestiti tramite Stripe (vedi punto 5).</li>
+<li><b>Dati di studio</b>: parole imparate, situazioni completate, statistiche di ripasso e streak giornaliero, salvati per farti ritrovare i progressi ad ogni accesso.</li>
+<li><b>Compagno di conversazione AI</b>: se lo usi, il testo che scrivi o dici in chat viene inviato ad <b>Anthropic</b>, il fornitore del modello linguistico che genera le risposte (vedi punto 5).</li>
+<li><b>Controllo della pronuncia</b>: il riconoscimento vocale è gestito direttamente dal tuo browser (es. dai servizi di Google su Chrome); l'audio non passa mai dai nostri server.</li>
+<li><b>Ascolto della pronuncia (sintesi vocale)</b>: il testo delle parole/frasi dell'app (non un tuo dato personale) viene inviato a <b>Microsoft</b> per generare l'audio.</li>
+</ul>
+<h3>MyShift</h3>
+<ul>
+<li><b>Titolare dell'account</b>: email, password (cifrata), nome dell'attività e delle sedi; dati dell'abbonamento gestiti tramite Stripe (vedi punto 5).</li>
+<li><b>Personale dell'attività</b>, inserito dal titolare: nome, ruoli, contratto (ore e costo orario), disponibilità, turni, timbrature, richieste di ferie o permesso con l'eventuale motivo. Il PIN personale è conservato solo in forma cifrata.</li>
+</ul>
+<h3>Rent&amp;Book (dimostrazione)</h3>
+<ul>
+<li>La versione dimostrativa online non salva e non invia i dati inseriti nei suoi moduli.</li>
+</ul>
+<h3>Su tutti i prodotti</h3>
+<ul>
+<li><b>Dati tecnici di utilizzo</b>: indirizzo IP, tipo di dispositivo e browser, pagine visitate — raccolti automaticamente dai nostri server per motivi di sicurezza e per il corretto funzionamento del servizio.</li>
+</ul>
+<p>Non raccogliamo dati di pagamento direttamente: i pagamenti degli abbonamenti sono gestiti da <b>Stripe</b>, che tratta quei dati secondo la propria informativa.</p>
+</section>
+<section>
+<h2>3. Come e perché usiamo i tuoi dati</h2>
+<p>Trattiamo i tuoi dati per le seguenti finalità:</p>
+<ul>
+<li><b>Erogare il servizio richiesto</b>: es. gestire la tua posizione in lista d'attesa e avvisarti quando un tavolo è pronto (base giuridica: esecuzione di un contratto/servizio richiesto dall'interessato).</li>
+<li><b>Inviare comunicazioni di servizio via WhatsApp</b>: aggiornamenti sullo stato della tua prenotazione, con il tuo consenso esplicito raccolto al momento dell'iscrizione alla lista (base giuridica: consenso).</li>
+<li><b>Avvisarti di nuove date/eventi su MyMood</b>, se hai lasciato un contatto tramite l'apposito modulo e hai spuntato la casella di consenso (base giuridica: consenso).</li>
+<li><b>Rispondere alle tue richieste</b>, per esempio per attivare un prodotto o parlare di un progetto (base giuridica: misure precontrattuali richieste dall'interessato).</li>
+<li><b>Sicurezza e prevenzione abusi</b>: es. limitare richieste eccessive da uno stesso indirizzo IP (base giuridica: legittimo interesse).</li>
+<li><b>Adempimenti di legge</b>, quando applicabile.</li>
+</ul>
+<p>Non utilizziamo i tuoi dati per finalità di marketing senza un consenso separato e specifico.</p>
+</section>
+<section>
+<h2>4. Messaggi WhatsApp</h2>
+<p><b>EasyWait</b> usa la <b>WhatsApp Business Platform di Meta</b> per inviare messaggi di servizio (non promozionali): aggiornamenti sulla posizione in lista d'attesa (conferma dell'iscrizione, avviso di tavolo disponibile, conferma o scadenza della proposta). Per farlo, il tuo numero di telefono e il contenuto di questi messaggi vengono condivisi con Meta Platforms Inc., che li tratta come fornitore di servizi di messaggistica secondo la <a href="https://www.whatsapp.com/legal/business-data-transfer-policy" target="_blank" rel="noopener">Business Data Transfer Policy di WhatsApp</a>.</p>
+<p>Puoi in qualsiasi momento richiedere allo staff del locale di essere rimosso dalla lista; questo interrompe l'invio di ulteriori messaggi relativi a quella richiesta.</p>
+</section>
+<section>
+<h2>5. Con chi condividiamo i dati</h2>
+<p>Oltre a Meta (per l'invio dei messaggi WhatsApp, vedi punto 4), i tuoi dati possono essere trattati dai fornitori tecnologici che ci permettono di erogare il servizio, tutti vincolati da accordi di trattamento dati conformi al GDPR:</p>
+<ul>
+<li><b>Render.com</b> e <b>Vercel Inc.</b> — hosting delle applicazioni e dei database.</li>
+<li><b>Stripe, Inc.</b> — gestione dei pagamenti degli abbonamenti a HACCPPLAY e MyShift, e di quelli a Globish Essenziale attivati in passato. Stripe riceve direttamente i dati della carta/metodo di pagamento; noi non li vediamo né li conserviamo.</li>
+<li><b>Anthropic PBC</b> — genera le risposte del Compagno di conversazione AI di Globish Essenziale a partire dai messaggi che gli scrivi.</li>
+<li><b>Microsoft Corporation</b> — sintesi vocale (ascolto della pronuncia) su Globish Essenziale.</li>
+<li><b>Resend</b> — invio delle email di servizio di Globish Essenziale.</li>
+<li><b>Sentry (Functional Software, Inc.)</b> — monitoraggio tecnico degli errori su Globish Essenziale, per individuare e correggere malfunzionamenti.</li>
+<li><b>Cloudflare, Inc.</b> — ospita i brani musicali del Sound Lab.</li>
+<li>Fornitori di infrastruttura database (Supabase, PostgreSQL / MongoDB gestiti) usati per conservare i dati in modo sicuro.</li>
+</ul>
+<p><b>Trasferimento dati fuori dall'UE.</b> Il servizio EasyWait è ospitato su server situati negli Stati Uniti (Oregon). Questo comporta un trasferimento dei dati fuori dallo Spazio Economico Europeo, effettuato sulla base delle clausole contrattuali standard adottate dalla Commissione Europea e delle garanzie offerte dal fornitore di hosting. MySciòApp e HACCPPLAY sono invece ospitati su server situati nell'Unione Europea (Francoforte).</p>
+<p>Non vendiamo né cediamo i tuoi dati a terzi per finalità pubblicitarie.</p>
+</section>
+<section>
+<h2>6. Per quanto tempo conserviamo i dati</h2>
+<p>I dati relativi a una singola prenotazione/lista d'attesa vengono conservati per il tempo necessario a gestire la serata e, successivamente, per un periodo ragionevole a fini di cronologia e assistenza, salvo cancellazione anticipata da parte del titolare del locale o su tua richiesta. I dati degli account staff/titolari vengono conservati finché l'account resta attivo.</p>
+</section>
+<section>
+<h2>7. I tuoi diritti</h2>
+<p>In base al GDPR, hai il diritto di richiedere in qualsiasi momento:</p>
+<ul>
+<li>l'<b>accesso</b> ai tuoi dati personali;</li>
+<li>la <b>rettifica</b> di dati inesatti o incompleti;</li>
+<li>la <b>cancellazione</b> dei tuoi dati ("diritto all'oblio");</li>
+<li>la <b>limitazione</b> del trattamento;</li>
+<li>la <b>portabilità</b> dei dati;</li>
+<li>l'<b>opposizione</b> al trattamento basato su legittimo interesse.</li>
+</ul>
+<p>Per esercitare questi diritti scrivi a <a href="mailto:info@myscio.it">info@myscio.it</a>. Hai inoltre sempre il diritto di proporre reclamo al Garante per la protezione dei dati personali.</p>
+</section>
+<section>
+<h2>8. Cookie</h2>
+<p>Il sito myscio.it non utilizza cookie di profilazione o di terze parti a fini pubblicitari. Alcuni dei nostri prodotti (es. EasyWait) usano un cookie tecnico per ricordare la lingua selezionata, strettamente necessario al funzionamento del servizio e non soggetto a consenso preventivo.</p>
+<p>Per la grafica del sito carichiamo i caratteri tipografici da Google Fonts: il tuo browser effettua quindi una richiesta ai server di Google, che riceve il tuo indirizzo IP secondo la propria informativa privacy. Non viene impostato alcun cookie di tracciamento da questo servizio.</p>
+<p>Per sapere quante persone visitano il sito usiamo <b>Vercel Web Analytics</b>: statistiche aggregate e anonime (pagine viste, provenienza, tipo di dispositivo), senza cookie.</p>
+</section>
+<section>
+<h2>9. Modifiche a questa informativa</h2>
+<p>Potremmo aggiornare periodicamente questa informativa per riflettere cambiamenti nei nostri servizi o negli obblighi di legge. La data di ultimo aggiornamento è indicata in cima alla pagina.</p>
+</section>
+<section>
+<h2>10. Contatti</h2>
+<div class="box">
+<p>Per qualsiasi domanda su questa informativa o sul trattamento dei tuoi dati:</p>
+<p><a href="mailto:info@myscio.it">info@myscio.it</a></p>
+</div>
+</section>
+</div>
+</main>
+<footer>
+  <div><a class="logo" href="/">MySci<b>ò</b></a><p>Il percorso di CarloMariaSciortino.<br>Vietri sul Mare, Italia.</p><p><a href="mailto:info@myscio.it">info@myscio.it</a></p></div>
+  <div><h2>Il sito</h2><a href="/">Home</a><a href="/system-thinking">System Thinking</a><a href="/visual-ai">Visual AI</a><a href="/sound-lab">Sound Lab</a><a href="/digital-lab">Digital Lab</a><a href="/about">About</a><a href="/contatti">Contatti</a></div>
+  <div><h2>Applicazioni</h2><a href="/digital-lab#easywait">EasyWait</a><a href="/digital-lab#haccpplay">HACCPPLAY</a><a href="/digital-lab#globish">Globish Essenziale</a><a href="/digital-lab#myshift">MyShift</a><a href="/digital-lab#myscioapp">MySciòApp</a><a href="/digital-lab#mymood">MyMood</a><a href="/digital-lab#rentbook">Rent&amp;Book</a></div>
+  <div><h2>Note legali</h2><a href="/privacy.html">Privacy</a><a href="/termini.html">Termini</a></div>
+</footer>
+<script src="/assets/site.js" defer></script>
 </body>
 </html>

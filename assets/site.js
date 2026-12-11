@@ -110,3 +110,8 @@ modulo?.addEventListener('submit', e => {
   location.href = `mailto:${modulo.dataset.email}?subject=${encodeURIComponent('Dal sito: ' + d.get('area'))}&body=${encodeURIComponent(corpo)}`;
   modulo.querySelector('.esito').textContent = `Si apre la tua posta con il messaggio pronto: premi Invia. Se non si apre, scrivi a ${modulo.dataset.email}.`;
 });
+document.querySelector('.modulo .copia')?.addEventListener('click', async e => {
+  const m = e.target.closest('.modulo'), esito = m.querySelector('.esito');
+  try { await navigator.clipboard.writeText(m.dataset.email); esito.textContent = `Indirizzo copiato: ${m.dataset.email}`; }
+  catch { esito.textContent = `Scrivi a ${m.dataset.email}`; }
+});
