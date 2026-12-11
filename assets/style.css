@@ -355,3 +355,14 @@ section[id] .stato:first-child{margin-top:0}
 footer .diritti{grid-column:1/-1;border-top:1px solid var(--line);padding-top:22px;margin-top:6px;font-size:13px;line-height:1.7;max-width:900px}
 footer .diritti a{color:var(--gold)}
 img,video{-webkit-user-drag:none}
+
+.segni{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px;margin:10px 0 70px}
+.segno{display:flex;flex-direction:column;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--bg2,#14171c);transition:border-color .2s,transform .2s}
+.segno:hover{border-color:var(--gold);transform:translateY(-3px)}
+.segno-img{display:flex;align-items:center;justify-content:center;box-sizing:border-box;height:clamp(340px,38vw,500px);background:#0b0d10;padding:22px}
+.segno-img img{max-height:100%;max-width:100%;width:auto;height:auto;border-radius:8px}
+.segno-testo{display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:26px 28px 30px}
+.segno-testo h2{margin:0;font-size:clamp(24px,2.4vw,32px)}
+.segno-desc{color:var(--soft)}
+.segno-testo .btn{margin-top:10px}
+@media(max-width:800px){.segni{grid-template-columns:1fr}}
