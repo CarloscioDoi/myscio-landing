@@ -351,3 +351,7 @@ section[id] .stato:first-child{margin-top:0}
 #ceramiche .cer-fila img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);transition:border-color .2s}
 #ceramiche .cer-fila a:hover img{border-color:var(--gold)}
 @media(max-width:700px){#ceramiche .cer-fila{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}#ceramiche .cer-fila a{flex:0 0 46%;scroll-snap-align:start}}
+
+footer .diritti{grid-column:1/-1;border-top:1px solid var(--line);padding-top:22px;margin-top:6px;font-size:13px;line-height:1.7;max-width:900px}
+footer .diritti a{color:var(--gold)}
+img,video{-webkit-user-drag:none}

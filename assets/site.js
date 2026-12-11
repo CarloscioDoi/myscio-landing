@@ -122,3 +122,7 @@ document.querySelectorAll('.pezzo').forEach(function(p){
     foto.src=b.dataset.foto; tasti.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
   })});
 });
+
+// Diritti d'autore, niente menu "salva immagine" né trascinamento di immagini e film
+document.addEventListener('contextmenu', e => { if (e.target.closest && e.target.closest('img, video')) e.preventDefault(); });
+document.addEventListener('dragstart', e => { if (e.target.tagName === 'IMG') e.preventDefault(); });
