@@ -319,3 +319,17 @@ section[id] .stato:first-child{margin-top:0}
   .libro{grid-template-columns:minmax(0,1fr);gap:30px}
   .libro img{max-width:270px;margin:0 auto}
 }
+
+/* ── il mondo Viziati ── */
+.mondo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.mondo img{width:100%;aspect-ratio:4/5;max-height:620px;object-fit:cover;display:block;border-radius:16px}
+.pensiero p{font-size:20px;line-height:1.7;margin-bottom:16px}
+@media (max-width:700px){
+  .mondo{grid-template-columns:minmax(0,1fr);gap:28px}
+  .pensiero p{font-size:17px}
+}
+.galleria.quattro{grid-template-columns:repeat(4,1fr)}
+.galleria.quattro img{aspect-ratio:3/4}
+@media (max-width:1000px){.galleria.quattro{grid-template-columns:repeat(2,1fr)}}
+.testo.pensiero{padding-top:0;padding-bottom:10px}
+.pensiero blockquote{font-size:clamp(21px,2.4vw,28px);margin:26px 0 30px}
