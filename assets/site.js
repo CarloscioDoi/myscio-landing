@@ -17,12 +17,12 @@ if (mappa) {
     imagine: { x: 79, y: 50, c: 'nodo', h: '<small>IMAGINE</small><b>Visual<br>AI</b>', u: '/visual-ai', d: 'Storie, immagini e cinema.' },
     feel: { x: 50, y: 79, c: 'nodo', h: '<small>FEEL</small><b>Sound<br>Lab</b>', u: '/sound-lab', d: 'Musica originale e identità sonore.' },
     build: { x: 21, y: 50, c: 'nodo', h: '<small>BUILD</small><b>Digital<br>Lab</b>', u: '/digital-lab', d: 'Sette applicazioni, su richiesta.' },
-    turtle: { x: 20, y: 14, c: 'punto', i: 'turtles/29.webp', u: '/progetti/vietri-turtles', d: 'VietriTurtles: raccontare e proteggere il mare.' },
-    vizzy: { x: 84, y: 17, c: 'punto', i: 'film/vizzyenz.jpg', u: '/visual-ai#vizzyenz', d: 'Vizzyenz: un film per le Luci d’Artista.' },
-    vice: { x: 93, y: 74, c: 'punto', i: 'film/vice-actually.jpg', u: '/visual-ai#vice-actually', d: 'Vice Actually: il Natale di Viziati.' },
-    incubo: { x: 73, y: 91, c: 'punto', i: 'film/da-incubo-01-stella-michelin.jpg', u: '/visual-ai#da-incubo-01-stella-michelin', d: 'Viziati da Incubo: la serie.' },
-    haccp: { x: 9, y: 76, c: 'punto', i: 'img/haccpplay.png', u: '/digital-lab#haccpplay', d: 'HACCPPLAY: autocontrollo senza pensieri.' },
-    globish: { x: 27, y: 91, c: 'punto', i: 'img/globish.png', u: '/digital-lab#globish', d: 'Globish Essenziale: parlare davvero.' },
+    turtle: { x: 20, y: 14, c: 'punto', i: 'turtles/29.webp', u: '/progetti/vietri-turtles', d: 'VietriTurtles, raccontare e proteggere il mare.' },
+    vizzy: { x: 84, y: 17, c: 'punto', i: 'film/vizzyenz.jpg', u: '/visual-ai#vizzyenz', d: 'Vizzyenz, un film per le Luci d’Artista.' },
+    vice: { x: 93, y: 74, c: 'punto', i: 'film/vice-actually.jpg', u: '/visual-ai#vice-actually', d: 'Vice Actually, il Natale di Viziati.' },
+    incubo: { x: 73, y: 91, c: 'punto', i: 'film/da-incubo-01-stella-michelin.jpg', u: '/visual-ai#da-incubo-01-stella-michelin', d: 'Viziati da Incubo, la serie.' },
+    haccp: { x: 9, y: 76, c: 'punto', i: 'img/haccpplay.png', u: '/digital-lab#haccpplay', d: 'HACCPPLAY, autocontrollo senza pensieri.' },
+    globish: { x: 27, y: 91, c: 'punto', i: 'img/globish.png', u: '/digital-lab#globish', d: 'Globish Essenziale, parlare davvero.' },
   };
   const legami = [['core','think'],['core','imagine'],['core','feel'],['core','build'],['think','turtle'],['turtle','imagine'],['imagine','vizzy'],['imagine','vice'],['vice','feel'],['feel','incubo'],['incubo','imagine'],['build','haccp'],['build','globish'],['globish','feel'],['build','turtle'],['think','vizzy']];
   const NS = 'http://www.w3.org/2000/svg';
@@ -107,11 +107,11 @@ modulo?.addEventListener('submit', e => {
   e.preventDefault();
   const d = new FormData(modulo);
   const corpo = `${d.get('messaggio')}\n\n${d.get('nome')}\n${d.get('email')}`;
-  location.href = `mailto:${modulo.dataset.email}?subject=${encodeURIComponent('Dal sito: ' + d.get('area'))}&body=${encodeURIComponent(corpo)}`;
-  modulo.querySelector('.esito').textContent = `Si apre la tua posta con il messaggio pronto: premi Invia. Se non si apre, scrivi a ${modulo.dataset.email}.`;
+  location.href = `mailto:${modulo.dataset.email}?subject=${encodeURIComponent('Dal sito, ' + d.get('area'))}&body=${encodeURIComponent(corpo)}`;
+  modulo.querySelector('.esito').textContent = `Si apre la tua posta con il messaggio pronto, premi Invia. Se non si apre, scrivi a ${modulo.dataset.email}.`;
 });
 document.querySelector('.modulo .copia')?.addEventListener('click', async e => {
   const m = e.target.closest('.modulo'), esito = m.querySelector('.esito');
-  try { await navigator.clipboard.writeText(m.dataset.email); esito.textContent = `Indirizzo copiato: ${m.dataset.email}`; }
+  try { await navigator.clipboard.writeText(m.dataset.email); esito.textContent = `Ho copiato l’indirizzo ${m.dataset.email}`; }
   catch { esito.textContent = `Scrivi a ${m.dataset.email}`; }
 });

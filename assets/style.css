@@ -306,3 +306,16 @@ section[id] .stato:first-child{margin-top:0}
 .legale ul{padding-left:20px}
 .legale b{font-weight:600;color:var(--ink)}
 .modulo .azioni{margin-top:0}
+
+/* ── il libro ── */
+.libro{display:grid;grid-template-columns:minmax(0,340px) minmax(0,640px);gap:56px;align-items:center}
+.libro img{width:100%;height:auto;display:block;border-radius:4px;box-shadow:0 24px 60px rgba(0,0,0,.55)}
+.libro-testo{align-self:start}
+.libro-testo p,.libro-testo li{color:var(--soft);margin-bottom:14px}
+.libro-testo ul{padding-left:20px}
+.libro-testo b{color:var(--gold);font-weight:600}
+.libro-testo .libro-attacco{font:400 italic 26px/1.4 'DM Serif Display',serif;color:var(--ink);margin-bottom:22px}
+@media (max-width:700px){
+  .libro{grid-template-columns:minmax(0,1fr);gap:30px}
+  .libro img{max-width:270px;margin:0 auto}
+}
