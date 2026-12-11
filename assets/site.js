@@ -122,3 +122,19 @@ document.querySelectorAll('.pezzo').forEach(function(p){
     foto.src=b.dataset.foto; tasti.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
   })});
 });
+
+
+// Avviso per i contenuti originali; i materiali di terzi mantengono le proprie licenze.
+const bloccoLegale = [...document.querySelectorAll('footer h2')].find(
+  titolo => titolo.textContent.trim() === 'Note legali'
+)?.parentElement;
+if (bloccoLegale && !bloccoLegale.querySelector('.avviso-copyright')) {
+  const nota = document.createElement('p');
+  nota.className = 'avviso-copyright';
+  nota.append('© 2026 Carlo Maria Sciortino. Tutti i diritti riservati sui contenuti originali di sua titolarità. Per richieste di riutilizzo: ');
+  const recapito = document.createElement('a');
+  recapito.href = 'mailto:info@myscio.it';
+  recapito.textContent = 'info@myscio.it';
+  nota.append(recapito, '.');
+  bloccoLegale.append(nota);
+}
