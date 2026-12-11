@@ -115,3 +115,10 @@ document.querySelector('.modulo .copia')?.addEventListener('click', async e => {
   try { await navigator.clipboard.writeText(m.dataset.email); esito.textContent = `Ho copiato l’indirizzo ${m.dataset.email}`; }
   catch { esito.textContent = `Scrivi a ${m.dataset.email}`; }
 });
+
+document.querySelectorAll('.pezzo').forEach(function(p){
+  var foto=p.querySelector('.pz-foto'), tasti=p.querySelectorAll('.pz-viste button');
+  tasti.forEach(function(b){b.addEventListener('click',function(){
+    foto.src=b.dataset.foto; tasti.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+  })});
+});
