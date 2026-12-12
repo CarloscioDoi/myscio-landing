@@ -367,3 +367,9 @@ img,video{-webkit-user-drag:none}
 .segno-desc{color:var(--soft)}
 .segno-testo .btn{margin-top:10px}
 @media(max-width:800px){.segni{grid-template-columns:1fr}}
+
+.scheda-fig{max-width:1100px;margin:0 auto 46px;padding:0 28px}
+.scheda-fig img{width:100%;height:auto;border-radius:16px;border:1px solid var(--line);display:block}
+.scheda-fig figcaption{margin-top:10px;font-size:13px;color:var(--mut)}
+.copertina.foto{padding:0;align-items:stretch;background:#1b1d1d}
+.copertina.foto img{width:100%;height:100%;object-fit:contain;display:block}
