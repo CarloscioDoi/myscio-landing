@@ -61,7 +61,7 @@ section{max-width:1400px;margin:0 auto;padding:clamp(56px,8vw,100px) var(--pad)}
 .area-carta h3{margin:40px 0 12px}
 .area-carta p{color:var(--mut);font-size:15px}
 
-.progetti{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:44px}
+.progetti{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-top:44px}
 .progetto{text-decoration:none;display:block}
 .progetto p{color:var(--mut);font-size:15px;margin-top:6px}
 .figura{display:block;aspect-ratio:4/5;border-radius:16px;overflow:hidden;background:var(--bg2);border:1px solid var(--line);transition:border-color .2s}
@@ -240,6 +240,7 @@ section:has(>.scatti){padding-top:0}
 .cat-energia{--tinta:#e0c060;--fondo:#2b2710}
 .cat-comunita{--tinta:#c99ab8;--fondo:#2b1a26}
 .cat-policy{--tinta:#9aaede;--fondo:#171f35}
+.cat-sport{--tinta:#8fd0a2;--fondo:#13291c}
 .filtri{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
 .filtri a{text-decoration:none;border:1px solid var(--line);border-radius:30px;padding:7px 16px;font-size:14px;color:var(--soft)}
 .filtri a:hover{border-color:var(--gold);color:var(--gold)}
