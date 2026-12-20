@@ -373,3 +373,13 @@ img,video{-webkit-user-drag:none}
 .scheda-fig figcaption{margin-top:10px;font-size:13px;color:var(--mut)}
 .copertina.foto{padding:0;align-items:stretch;background:#1b1d1d}
 .copertina.foto img{width:100%;height:100%;object-fit:contain;display:block}
+.progetti.tre{grid-template-columns:repeat(3,minmax(0,260px))}
+.temi{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:44px 0 30px}
+.tema{border:1px solid var(--line);border-top:3px solid var(--tinta);border-radius:14px;padding:18px 18px 12px;background:var(--bg2)}
+.tema h3{font-size:18px;line-height:1.25;margin:0 0 12px}
+.tema h3 span{display:block;font-size:13px;color:var(--tinta);margin-bottom:4px}
+.tema ul{list-style:none;margin:0;padding:0}
+.tema li a{display:block;padding:7px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--mut);font-size:14px;line-height:1.4}
+.tema li a:hover{color:var(--gold)}
+@media(max-width:980px){.temi{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.temi{grid-template-columns:1fr}.progetti.tre{grid-template-columns:repeat(2,1fr)}}
