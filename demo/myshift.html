@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prova MyShift, la demo | MySciò</title>
+<meta name="description" content="La demo di MyShift. Genera i turni della settimana, sposta le persone, timbra con il PIN. Si prova subito, senza registrazione.">
+<link rel="canonical" href="https://myscio.it/demo/myshift">
+<meta property="og:title" content="Prova MyShift, la demo">
+<meta property="og:description" content="Genera i turni della settimana in un tocco. Senza registrazione.">
+<meta property="og:image" content="https://myscio.it/assets/img/myshift.png">
+<meta name="author" content="CarloMariaSciortino">
+<meta name="robots" content="max-image-preview:large, noai, noimageai">
+<meta name="theme-color" content="#06122b">
+<link rel="icon" href="/assets/img/myshift.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/demo/myshift.css">
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+<header>
+  <a class="marchio" href="/digital-lab#myshift"><img src="/assets/img/myshift.png" alt="" width="40" height="40">My<b>Shift</b></a>
+  <nav aria-label="Sezioni della demo" id="nav">
+    <button data-vista="turni" aria-current="page">Turni</button>
+    <button data-vista="ruoli">Fabbisogno</button>
+    <button data-vista="persone">Personale</button>
+    <button data-vista="timbra">Timbratura</button>
+    <button data-vista="presenze">Presenze</button>
+  </nav>
+</header>
+<p class="avviso">Stai provando la demo, con persone e dati inventati. Resta tutto sul tuo schermo e se ricarichi la pagina si riparte da capo.</p>
+<main id="vista" tabindex="-1"><noscript>Per provare la demo serve JavaScript attivo nel browser.</noscript></main>
+<p id="annuncio" role="status" aria-live="polite"></p>
+<footer>
+  <p>Ti serve per il tuo locale?</p>
+  <a class="pieno" href="mailto:info@myscio.it?subject=Richiedo%20MyShift">Richiedi accesso</a>
+  <a href="/digital-lab#myshift">Torna a MySciò</a>
+  <small>© 2026 CarloMariaSciortino. Tutti i diritti riservati.</small>
+</footer>
+<script src="/assets/demo/myshift-dati.js"></script>
+<script src="/assets/demo/myshift-motore.js"></script>
+<script src="/assets/demo/myshift.js"></script>
+</body>
+</html>
