@@ -387,3 +387,8 @@ img,video{-webkit-user-drag:none}
 .film.largo video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#000;border:1px solid var(--line);border-radius:16px;margin-bottom:14px}
 .film.largo p{max-width:720px}
 @media(max-width:600px){.film.largo p{display:block}}
+
+/* ── Under One Sky ── */
+.fotogrammi{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding-top:0;padding-bottom:0}
+.fotogrammi img{width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}
+@media(max-width:700px){.fotogrammi{grid-template-columns:1fr}.film.largo p{display:block}}
