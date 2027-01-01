@@ -392,3 +392,8 @@ img,video{-webkit-user-drag:none}
 .fotogrammi{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding-top:0;padding-bottom:0}
 .fotogrammi img{width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}
 @media(max-width:700px){.fotogrammi{grid-template-columns:1fr}.film.largo p{display:block}}
+
+/* ── Calù: una campagna, il primo spot più grande ── */
+.pellicole.campagna{grid-template-columns:1.45fr 1fr 1fr;max-width:960px;align-items:start}
+.campagna + .nota{color:var(--mut);font-size:15px;max-width:720px;margin-top:26px}
+@media(max-width:700px){.pellicole.campagna{grid-template-columns:1fr 1fr}.campagna .film:first-child{grid-column:1/-1}.campagna .film p{display:block}}
